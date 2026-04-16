@@ -7,11 +7,11 @@
 }
 
 body {
-  @apply bg-[#0a0a0a] text-white font-sans antialiased;
+  @apply bg-[#020617] text-white font-sans antialiased;
 }
 
 .glass-card {
-  @apply bg-white/5 border border-white/10 backdrop-blur-md rounded-2xl;
+  @apply bg-white/[0.03] border border-white/10 backdrop-blur-xl rounded-2xl shadow-2xl;
 }
 
 .text-gradient {

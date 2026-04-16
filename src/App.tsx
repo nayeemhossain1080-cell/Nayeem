@@ -81,9 +81,15 @@ const SectionTitle = ({ children, icon }: { children: React.ReactNode, icon?: Re
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-[#0a0a0a] selection:bg-emerald-500/30">
+    <div className="min-h-screen bg-[#020617] selection:bg-emerald-500/30 relative overflow-hidden">
+      {/* Background Glow */}
+      <div className="absolute top-0 left-0 w-full h-full pointer-events-none">
+        <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-emerald-500/5 blur-[120px] rounded-full"></div>
+        <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-cyan-500/5 blur-[120px] rounded-full"></div>
+      </div>
+      
       {/* Navigation */}
-      <nav className="fixed top-0 w-full z-50 border-b border-white/5 bg-[#0a0a0a]/80 backdrop-blur-xl">
+      <nav className="fixed top-0 w-full z-50 border-b border-white/5 bg-[#020617]/80 backdrop-blur-xl">
         <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
           <span className="font-mono font-bold text-emerald-400">NAIM.DS</span>
           <div className="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-400">
